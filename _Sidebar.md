@@ -1,8 +1,3 @@
-#### Modelo conceptual
-* [Modelo conceptual Alejandro](Modelo-conceptual-Alejandro)
-* [Modelo conceptual Laura](Modelo-conceptual-Laura)
-* [Modelo conceptual unificado](Modelo-conceptual-unificado)
-
 ------------
 #### Historias de usuario
 * [Listado de historias de usuario](Listado-de-historias-de-usuario)
