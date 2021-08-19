@@ -6,6 +6,7 @@
 
 ------------
 #### Proyecto 
+* [Documento general del proyecto](Documento-proyecto)
 * [Problema del proyecto](Problema-proyecto)
 * [Objetivo del proyecto](objetivo-proyecto)
 * [Riesgos identificados​](riesgos-identificados​)
