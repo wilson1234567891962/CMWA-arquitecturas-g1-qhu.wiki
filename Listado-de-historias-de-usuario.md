@@ -2,7 +2,7 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU001](HU001) | Listar actividades  | Como usuario quiero ver un listado de las actividades para revisar todas aquellas que están registradas y llevar las cuentas de estas. | 	@wilson.gonzalez   | 
+| [HU001](HU001) | Ingresar a un paciente | Como usuario quiero poder tener el sistema operando para poder ingresar diferentes usuarios cuando se presenten periodos de enfermedades respiratorias para las  consulta externa y a urgencias  | 	@wilson.gonzalez   | 
 | [HU002](HU002) | Abrir actividad  | Como usuario quiero abrir un actividad para ver su información y conocer sus gastos y demás detalles relevantes. | 	@wilson.gonzalez    | 
 | [HU003](HU003)| Crear actividad | Como usuario quiero crear una actividad con un nombre único para llevar las cuentas de ésta y sus viajeros. | 	@wilson.gonzalez    |
 | [HU004](HU004)| Editar actividad  | Como usuario quiero editar una actividad para actualizar o corregir su nombre. | 	@wilson.gonzalez    | 
