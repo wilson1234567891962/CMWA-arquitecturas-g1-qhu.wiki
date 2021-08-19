@@ -5,8 +5,6 @@
 
 ------------
 #### Historias de usuario
-* [Historias de usuario Alejandro](Historias-de-usuario-Alejandro)
-* [Historias de usuario Laura](Historias-de-usuario-Laura)
 * [Listado de historias de usuario](Listado-de-historias-de-usuario)
 
 ------------
