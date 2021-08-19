@@ -1,3 +1,3 @@
 #### Modelo de Componentes
 
-![](https://user-images.githubusercontent.com/33532595/130105123-988ca20f-ee10-43d4-afeb-df4df3b1c3db.JPG)
+![](https://user-images.githubusercontent.com/33532595/130105511-fb3a116d-bba7-4541-b843-464b8405b007.JPG)
