@@ -1,4 +1,3 @@
-### Vision 
 
 #### Aspectos
 1. Pacientes y/o usuarios afectados por la integración de nuevos sistemas de información.
