@@ -5,7 +5,7 @@
 ------------
 
 ------------
-#### Objetivo del proyecto
+#### Proyecto 
 * [Objetivo del proyecto](objetivo-proyecto)
 
 ------------
