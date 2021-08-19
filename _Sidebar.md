@@ -12,19 +12,7 @@
 * [Diseño UML de la solución](Diseño-UML-de-la-solución)
 
 ------------
-#### Flujos de trabajo
-* [Flujo de trabajo](Flujo-de-trabajo)
-* [Flujo de trabajo - Semana 6](Flujo-de-trabajo-Semana-6)
-* [Flujo de trabajo - Semana 7](Flujo-de-trabajo-Semana-7)
 
-------------
-#### Retrospectiva y video
-* [Entrega Final](Entrega-final)
-* [Retrospectiva](Retrospectiva)
-* [Video](Video)
-* [Análisis](Analisis)
-
-------------
 #### Glosario
 * [Glosario](Glosario)
 
