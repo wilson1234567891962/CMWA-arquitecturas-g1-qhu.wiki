@@ -10,6 +10,7 @@
 * [Riesgos identificados​](riesgos-identificados​)
 * [Objetivos de los Stakeholders​](Objetivos-Stakeholders​)
 * [Restricciones de Negocio​](Restricciones-Negocio​)
+* [Restricciones de Tecnología​](Restricciones-Tecnología​)
 ------------
 
 #### Diagramas
