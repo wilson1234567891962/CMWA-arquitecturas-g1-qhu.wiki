@@ -9,6 +9,7 @@
 * [Objetivo del proyecto](objetivo-proyecto)
 * [Riesgos identificados​](riesgos-identificados​)
 * [Objetivos de los Stakeholders​](Objetivos-Stakeholders​)
+* [Restricciones de Negocio​](Restricciones-Negocio​)
 ------------
 
 #### Diagramas
