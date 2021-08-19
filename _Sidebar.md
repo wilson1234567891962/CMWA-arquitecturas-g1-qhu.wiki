@@ -7,7 +7,7 @@
 ------------
 #### Proyecto 
 * [Objetivo del proyecto](objetivo-proyecto)
-* [Vision de arquitectura](Vision-arquitectura)
+* [Riesgos identificados​](riesgos-identificados​)
 ------------
 
 #### Diagramas
