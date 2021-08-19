@@ -10,6 +10,3 @@
 
 #### Glosario
 * [Glosario](Glosario)
-
-#### Formatos
-* [Formato historia de usuario detallada](Formatos)
