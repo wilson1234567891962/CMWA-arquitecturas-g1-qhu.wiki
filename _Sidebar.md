@@ -6,6 +6,7 @@
 
 ------------
 #### Proyecto 
+* [Problema del proyecto](Problema-proyecto)
 * [Objetivo del proyecto](objetivo-proyecto)
 * [Riesgos identificados​](riesgos-identificados​)
 * [Objetivos de los Stakeholders​](Objetivos-Stakeholders​)
