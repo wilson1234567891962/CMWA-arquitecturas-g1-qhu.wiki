@@ -5,6 +5,7 @@
 ------------
 #### Diagramas
 * [Diseño UML de la solución](Diseño-UML-de-la-solución)
+* [Modelo de Despliegue](Diseño-Despliegue)
 
 ------------
 
