@@ -8,5 +8,6 @@
 | [HU005](HU005) | Registrar evento en la historia clínica  |   | 	@wilson.beltran| 
 | [HU006](HU006) | Asignar citas |   | 	@wilson.beltran| 
 | [HU007](HU006) | Dar salida a pacientes |   | 	@wilson.beltran| 
+| [HU008](HU008) | Confidencialidad de información |   | 	@Cristian| 
 
 
