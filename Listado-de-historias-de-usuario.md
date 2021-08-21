@@ -7,6 +7,6 @@
 | [HU004](HU004) | Prestacion de servicios | Como usuario quiero contar con un sistema que tenga la máxima disponibilidad para prestar los servicios  | 	@wilson.gonzalez   | 
 | [HU005](HU005) | Registrar evento en la historia clínica  |   | 	@wilson.beltran| 
 | [HU006](HU006) | Asignaar citas |   | 	@wilson.beltran| 
-| [HU007](HU006) | Consolidar cuenta |   | 	@wilson.beltran| 
+| [HU007](HU006) | Dar salida a pacientes |   | 	@wilson.beltran| 
 
 
