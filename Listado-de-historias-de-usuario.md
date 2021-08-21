@@ -11,5 +11,6 @@
 | [HU007](HU007) | Dar salida a paciente | Como usuario, cuando solicite la salida de un paciente dado que el sistema opera normalmente y hay una emergencia quiero poder dar la salida a un paciente para poder liberar la ocupación de la clínica. Esto debe suceder en menos de 1 segundo.  | 	@wilson.beltran| 
 | [HU008](HU008) | Confidencialidad de información | Como paciente quiero que mi información permanezca privada y encriptada para evitar el acceso no autorizado a la misma. Esto debe suceder el 100 % de las veces.   | 	@Cristian| 
 | [HU009](HU009) | Generación de reportes directivos | Como director quiero tener disponible en todo momento el reporte para tomar decisiones alineadas con la estrategia. Esto NO debe tomar más de 2 minutos.   | 	@Cristian| 
+| [HU010](HU010) | Integración nueva empresa| Como personal administrativo quiero integrar nuevas empresas para continuar con el crecimiento de la clínica. Esto NO debe tomar más de 4 meses.   | 	@Cristian| 
 
 
