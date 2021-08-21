@@ -14,4 +14,4 @@
 | [HU010](HU010) | Integración nueva empresa| Como personal administrativo quiero integrar nuevas empresas para continuar con el crecimiento de la clínica. Esto NO debe tomar más de 4 meses.   | 	@Cristian| 
 | [HU011](HU010) | Crear tablero de control| Como directivo quiero tener un tablero de control para ver los indicadores financieros y de operación de servicios de salud, sin que esto afecte la operación. Los eventos deberán mostrarse con un retardo inferior a un minuto   | 	@Marbyl| 
 | [HU012](HU010) | Consolidar cuenta de un paciente| Como usuario quiero consolidar la cuenta de un paciente en menos de 30 segundos, este valor deberá incluir todos los servicios prestados al paciente desde su ingreso.   | 	@Marbyl|
-|| [HU013(HU010) |Como usuario quiero agregar un médico al catálogo de médicos  ​| 	@Marbyl|
+|[HU013(HU010) |Agregar médico al catálogo de médicos. |Como usuario quiero agregar un médico al catálogo de médicos para que se aumente la oferta de profesionales de la salud. ​| 	@Marbyl|
