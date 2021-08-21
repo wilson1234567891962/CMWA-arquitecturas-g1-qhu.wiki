@@ -9,7 +9,7 @@
 | [HU005](HU005) | Registrar evento en la historia clínica  | Como doctor, cuando registro un nuevo evento en la historia clínica de un paciente dado que el sistema opera normalmente quiero que sea visible para todo el personal de salud en cualquier sede para que pueda ser consultado. Esto debe suceder en menos de un minuto. | 	@wilson.beltran| 
 | [HU006](HU006) | Asignar cita | Como paciente, cuando llame para reservar una cita dado que el sistema opera normalmente quiero obtener la confirmación para poder colgar. Esto debe suceder en el 100% de las veces.   | 	@wilson.beltran| 
 | [HU007](HU007) | Dar salida a paciente | Como usuario, cuando solicite la salida de un paciente dado que el sistema opera normalmente quiero poder dar la salida a un paciente para poder liberar la ocupación de la clínica. Esto debe suceder en menos de 1 segundo.  | 	@wilson.beltran| 
-| [HU008](HU008) | Confidencialidad de información | Como paciente quiero que mi información permanezca privada y encriptada para evitar el acceso no autorizado a la misma.  | 	@Cristian| 
-| [HU009](HU009) | Generación de reportes directivos | Como director quiero tener disponible en todo momento el reporte para tomar decisiones alineadas con la estrategia.  | 	@Cristian| 
+| [HU008](HU008) | Confidencialidad de información | Como paciente quiero que mi información permanezca privada y encriptada para evitar el acceso no autorizado a la misma. Esto debe suceder el 100 % de las veces.   | 	@Cristian| 
+| [HU009](HU009) | Generación de reportes directivos | Como director quiero tener disponible en todo momento el reporte para tomar decisiones alineadas con la estrategia. Esto NO debe tomar más de 2 minutos.   | 	@Cristian| 
 
 
