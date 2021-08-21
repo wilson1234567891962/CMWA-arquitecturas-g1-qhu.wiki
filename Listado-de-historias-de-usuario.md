@@ -6,4 +6,6 @@
 | [HU002](HU002) | Disponibilidad de servicios| Como usuario quiero que los pacientes y usuarios de la clínica no deberán verse afectados por las nuevas adquisiciones para seguir operando  | 	@wilson.gonzalez   | 
 | [HU004](HU004) | Prestacion de servicios | Como usuario quiero contar con un sistema que tenga la máxima disponibilidad para prestar los servicios  | 	@wilson.gonzalez   | 
 | [HU005](HU005) | Registro de evento en la historia clínica  |   | 	@wilson.beltran| 
+| [HU006](HU006) | Asignación de citas |   | 	@wilson.beltran| 
+
 
