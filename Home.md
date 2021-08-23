@@ -1,4 +1,4 @@
-## Proyecto Cuentas Claras
+## Proyecto Clínica ABC
 ### Integrantes
 
 |Nombre|Correo|
