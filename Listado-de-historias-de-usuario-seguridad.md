@@ -7,3 +7,4 @@
 |------------------------|--------------|-----------------|-------------|
 | [HU001](HU001-01) | Información del paciente| Como usuario quiero poder garantizar que toda la información del paciente y su historia clínica deberá ser confidencia | 	@wilson.gonzalez   | 
 | [HU002](HU002-02) | Información del paciente| Como usuario quiero poder garantizar que toda la información del paciente  no se ha modificado o adulterado bajo ninguna circunstancia. | 	@wilson.gonzalez   | 
+| [HU002](HU003-03) | | Como usuario quiero poder garantizar que un nuevo evento registrado en la historia clínica de un paciente deberá estar visible para todo el personal de salud en cualquier sede en menos de un minuto.  | 	@wilson.gonzalez   | 
