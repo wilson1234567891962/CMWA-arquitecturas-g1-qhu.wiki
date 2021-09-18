@@ -1,8 +1,5 @@
 #### Listado de historias de usuario seleccionadas 
-| Identificador          | Nombre       | Descripción     | Responsable | 
-|------------------------|--------------|-----------------|-------------|
-| [HU006](HU006) | Asignar cita | **Como** paciente, **cuando** llame para reservar una cita **dado que** el sistema opera normalmente **quiero** obtener la confirmación **para** poder colgar. **Esto debe** suceder en el 99.99% de las veces.   | 	@wilson.beltran| 
-| [HU012](HU012) | Consolidar cuenta de un paciente| **Como** usuario **cuando** consolido cuenta de un paciente **dado** que el sistema opera normalmente **quiero** que cualquier falla sea detectada **para** finalizar la consolidación de la cuenta de forma exitosa. **Esto debe suceder** el 99.999 % de las veces.| 	@Marbyl|
+
 
 #### Listado de historias de usuario
 
