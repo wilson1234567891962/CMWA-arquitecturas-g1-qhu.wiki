@@ -5,4 +5,6 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU001](HU001-01) | Ingresar a un paciente | Como usuario quiero poder tener el sistema operando para poder ingresar diferentes usuarios cuando se presenten periodos de enfermedades respiratorias para las  consulta externa y a urgencias  | 	@wilson.gonzalez   | 
+| [HU001](HU001-01) | Información del paciente| Como usuario quiero poder garantizar que toda la información de un paciente sea
+en su historia clínica deberá ser
+confidencia | 	@wilson.gonzalez   | 
