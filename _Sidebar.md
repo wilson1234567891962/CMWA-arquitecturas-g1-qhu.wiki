@@ -1,7 +1,7 @@
 ------------
 #### Historias de usuario
 * [Listado de historias de usuario de disponibilidad](Listado-de-historias-de-usuario)
-* [Listado de historias de usuario de seguridad](Listado-de-historias-de-usuario-seguridad)
+* [Listado de historias de usuario de confidencialidad e integridad](Listado-de-historias-de-usuario-seguridad)
 ------------
 
 ------------
