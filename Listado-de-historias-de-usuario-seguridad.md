@@ -1,5 +1,8 @@
 #### Listado de historias de usuario seleccionadas 
-
+| Identificador          | Nombre       | Descripción     | Responsable | 
+|------------------------|--------------|-----------------|-------------|
+| []() |  |   | 	@| 
+| []() |  |   | 	@|
 
 #### Listado de historias de usuario
 
