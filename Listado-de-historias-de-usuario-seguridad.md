@@ -12,5 +12,5 @@
 | [HU002](HU002-02) | Información del paciente| Como usuario quiero poder garantizar que toda la información del paciente  no se ha modificado o adulterado bajo ninguna circunstancia. | 	@wilson.gonzalez   | 
 | [HU003](HU003-03) | Disponibilidad del evento | Como usuario quiero poder garantizar que un nuevo evento registrado en la historia clínica de un paciente deberá estar visible para todo el personal de salud en cualquier sede   | 	@wilson.gonzalez   | 
 | [HU004](HU004-04) | Dar salida a paciente | **Como** usuario **cuando** registro la salida de un paciente **dado que** el sistema opera normalmente **quiero** que la información permanezca inmodificable **para** conservar la información registrada en dicho momento. **Esto debe suceder** 100% de las veces.    | @wilson.beltran  | 
-| [HU005](HU005-05) |  |   | @wilson.beltran  | 
+| [HU005](HU005-05) | Asignar cita | **Como** usuario **cuando** solicito una cita **dado que** el sistema opera normalmente **quiero** que solo las personas autorizadas puedan modificar la solicitud **para** garantizar la atención de los servicios de salud requeridos. **Esto debe suceder** 100% de las veces.  | @wilson.beltran  | 
 | [HU006](HU006-06) |  |   | @wilson.beltran  | 
