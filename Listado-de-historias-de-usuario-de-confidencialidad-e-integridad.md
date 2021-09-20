@@ -8,7 +8,7 @@
 
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU001](HU001-01) | Información del paciente| Como usuario quiero poder garantizar que toda la información del paciente y su historia clínica deberá ser confidencia | 	@wilson.gonzalez   | 
+| [HU001](HU001-01) | Información del paciente| **Como** usuario **cuando** se consulte la información del paciente **dado que** el sistema opera normalmente **quiero** que la información permanezca confidencial **para** garantizar  **Esto debe suceder** 100% de las veces. | 	@wilson.gonzalez   | 
 | [HU002](HU002-02) | Información del paciente| Como usuario quiero poder garantizar que toda la información del paciente  no se ha modificado o adulterado bajo ninguna circunstancia. | 	@wilson.gonzalez   | 
 | [HU003](HU003-03) | Disponibilidad del evento | Como usuario quiero poder garantizar que un nuevo evento registrado en la historia clínica de un paciente deberá estar visible para todo el personal de salud en cualquier sede   | 	@wilson.gonzalez   | 
 | [HU004](HU004-04) | Dar salida a paciente | **Como** usuario **cuando** registro la salida de un paciente **dado que** el sistema opera normalmente **quiero** que la información permanezca inmodificable **para** conservar la información registrada en dicho momento. **Esto debe suceder** 100% de las veces.    | @wilson.beltran  | 
